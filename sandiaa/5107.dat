@@ -1,0 +1,71 @@
+1	Can add log entry	1	add_logentry
+2	Can change log entry	1	change_logentry
+3	Can delete log entry	1	delete_logentry
+4	Can view log entry	1	view_logentry
+5	Can add permission	2	add_permission
+6	Can change permission	2	change_permission
+7	Can delete permission	2	delete_permission
+8	Can view permission	2	view_permission
+9	Can add group	3	add_group
+10	Can change group	3	change_group
+11	Can delete group	3	delete_group
+12	Can view group	3	view_group
+13	Can add user	4	add_user
+14	Can change user	4	change_user
+15	Can delete user	4	delete_user
+16	Can view user	4	view_user
+17	Can add content type	5	add_contenttype
+18	Can change content type	5	change_contenttype
+19	Can delete content type	5	delete_contenttype
+20	Can view content type	5	view_contenttype
+21	Can add session	6	add_session
+22	Can change session	6	change_session
+23	Can delete session	6	delete_session
+24	Can view session	6	view_session
+25	Can add Categoría	7	add_categoria
+26	Can change Categoría	7	change_categoria
+27	Can delete Categoría	7	delete_categoria
+28	Can view Categoría	7	view_categoria
+29	Can add Promoción	8	add_promocion
+30	Can change Promoción	8	change_promocion
+31	Can delete Promoción	8	delete_promocion
+32	Can view Promoción	8	view_promocion
+33	Can add Registro de Usuario	9	add_registrousuario
+34	Can change Registro de Usuario	9	change_registrousuario
+35	Can delete Registro de Usuario	9	delete_registrousuario
+36	Can view Registro de Usuario	9	view_registrousuario
+37	Can add Horario Disponible	10	add_horariodisponible
+38	Can change Horario Disponible	10	change_horariodisponible
+39	Can delete Horario Disponible	10	delete_horariodisponible
+40	Can view Horario Disponible	10	view_horariodisponible
+41	Can add Combo	11	add_combo
+42	Can change Combo	11	change_combo
+43	Can delete Combo	11	delete_combo
+44	Can view Combo	11	view_combo
+45	Can add Reserva	12	add_reserva
+46	Can change Reserva	12	change_reserva
+47	Can delete Reserva	12	delete_reserva
+48	Can view Reserva	12	view_reserva
+49	Can add Pago	13	add_pago
+50	Can change Pago	13	change_pago
+51	Can delete Pago	13	delete_pago
+52	Can view Pago	13	view_pago
+53	Can add Cancelación	14	add_cancelacion
+54	Can change Cancelación	14	change_cancelacion
+55	Can delete Cancelación	14	delete_cancelacion
+56	Can view Cancelación	14	view_cancelacion
+57	Can add Servicio	15	add_servicio
+58	Can change Servicio	15	change_servicio
+59	Can delete Servicio	15	delete_servicio
+60	Can view Servicio	15	view_servicio
+61	Can add Detalle de Reserva	16	add_detallereserva
+62	Can change Detalle de Reserva	16	change_detallereserva
+63	Can delete Detalle de Reserva	16	delete_detallereserva
+64	Can view Detalle de Reserva	16	view_detallereserva
+65	Can add Detalle Combo Servicio	17	add_comboservicio
+66	Can change Detalle Combo Servicio	17	change_comboservicio
+67	Can delete Detalle Combo Servicio	17	delete_comboservicio
+68	Can view Detalle Combo Servicio	17	view_comboservicio
+\.
+
+

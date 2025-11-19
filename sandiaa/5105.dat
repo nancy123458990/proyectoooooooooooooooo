@@ -1,0 +1,20 @@
+1	admin	logentry
+2	auth	permission
+3	auth	group
+4	auth	user
+5	contenttypes	contenttype
+6	sessions	session
+7	fiesta	categoria
+8	fiesta	promocion
+9	fiesta	registrousuario
+10	fiesta	horariodisponible
+11	fiesta	combo
+12	fiesta	reserva
+13	fiesta	pago
+14	fiesta	cancelacion
+15	fiesta	servicio
+16	fiesta	detallereserva
+17	fiesta	comboservicio
+\.
+
+

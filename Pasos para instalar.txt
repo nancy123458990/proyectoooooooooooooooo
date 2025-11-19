@@ -1,0 +1,63 @@
+1RO   PART1
+Descomprimir en sandiaa: Busca el archivo sandiaa.tar 
+Crear una base de datos con el nombre sandia
+Darle click derecho a la base de datos y darle a restaurar 
+Despues en Format, selecciona Directory y elijes la carpeta descomprimida
+La restauras y listo 
+
+2DO
+Abrir la carpeta en visual studio pero la que se llama sandia 
+abrimos una terminal desde command prompt y pegamos 
+
+python -m venv venv
+
+.\venv\Scripts\activate
+
+pip install django djangorestframework djangorestframework-simplejwt django-cors-headers psycopg2-binary
+
+esperamos a que cargue, con su respectiva paciencia no cierren esto
+
+3RO 
+Despues buscamos el siguiente archivo en la siguiente ruta eventos/eventos/settings.py
+Buscamos en la seccion de DATABASES y cambian la contraseña o PASSWORD por la suya
+
+4TO
+En la misma terminal pegamos 
+
+cd eventos
+
+python manage.py runserver
+
+Entramos 
+http://127.0.0.1:8000/api/
+y comprobamos que nos funcione
+
+Listo terminamos con la primera parte ahora sigue la siguiente
+
+
+1RO PART2
+
+Clic derecho en visual estudio y abrir nueva pestaña
+Abrimos la carpeta llamada sandia-frontend
+
+2DO
+Abrimos otra terminal en command prompt y pegamos
+
+npm install
+
+Esperamos con paciencia
+
+3RO 
+Iniciamos el servidor y probamos
+Pegamos alli mismo
+npm run dev
+
+
+4TO 
+Abrirmos el siguiente enlace http://localhost:5173/
+o el que les salga
+ 
+
+LISTO YA TERMINASTE DE INSTALAR TODO, NO OLVIDES TENER LOS 2 SERVER PRENDIDOS Y ABIERTO Ademas de PgAdmin PARA QUE TE FUNCIONE LAS PRUEBAS 
+
+
